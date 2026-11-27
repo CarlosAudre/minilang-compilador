@@ -1,6 +1,6 @@
 # Relatório: itens (f) e (g)
 
-> Texto para incorporar ao `docs/relatorio.pdf` (seções B.6 e B.7 e Parte A).
+> Conteúdo já incorporado ao `docs/relatorio.pdf` (seções 2, 4.F e 4.G, e exemplos 5 e 6 da Parte A). Este arquivo fica como versão em texto, com as tabelas completas.
 > As mensagens abaixo foram copiadas da execução real de `exemplos/erros/*.ml`.
 
 ## B.6 Catálogo de erros (item f)
